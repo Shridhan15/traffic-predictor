@@ -1,0 +1,65 @@
+{
+  "model_arch": {
+    "input_size": 22,
+    "hidden_size": 64,
+    "num_layers": 2,
+    "dropout": 0.2,
+    "lookback": 24
+  },
+  "feature_columns": [
+    "traffic_volume",
+    "temp",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "is_holiday",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_weekend",
+    "weather_main_Clear",
+    "weather_main_Clouds",
+    "weather_main_Drizzle",
+    "weather_main_Fog",
+    "weather_main_Haze",
+    "weather_main_Mist",
+    "weather_main_Rain",
+    "weather_main_Smoke",
+    "weather_main_Snow",
+    "weather_main_Squall",
+    "weather_main_Thunderstorm"
+  ],
+  "weather_columns": [
+    "weather_main_Clear",
+    "weather_main_Clouds",
+    "weather_main_Drizzle",
+    "weather_main_Fog",
+    "weather_main_Haze",
+    "weather_main_Mist",
+    "weather_main_Rain",
+    "weather_main_Smoke",
+    "weather_main_Snow",
+    "weather_main_Squall",
+    "weather_main_Thunderstorm"
+  ],
+  "target_column": "traffic_volume",
+  "target_mean": 2956.72733451135,
+  "target_std": 1887.7379493682404,
+  "congestion_thresholds": {
+    "light_max": 1200.0,
+    "moderate_max": 2706.6538513604983,
+    "heavy_max": 4659.0,
+    "severe_ref": 5631.0
+  },
+  "metrics": {
+    "lstm_mae": 161.40438180395935,
+    "lstm_rmse": 245.19066808755338,
+    "naive_mae": 582.6751496113566,
+    "naive_rmse": 808.226381105629
+  },
+  "env_versions": {
+    "torch": "2.14.1+cpu",
+    "scikit_learn": "1.6.1"
+  }
+}
