@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+
+@layer base {
+  html,
+  body {
+    background-color: #020617;
+    color: #e2e8f0;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.glass-card {
+  @apply bg-slate-900/60 backdrop-blur-md border border-slate-800/80 rounded-2xl shadow-lg shadow-slate-950/40;
+}
+
+input[type="range"] {
+  accent-color: #22d3ee;
+}
